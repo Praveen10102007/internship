@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f2;
+    color: #333333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+
+/* ------------------------------
+   2. Navigation Bar
+------------------------------ */
+
+header {
+    background-color: #f4f4f2;
+    padding: 20px 10%;
+    border-bottom: 1px solid #dddddd;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 24px;
+    color: #222222;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 15px;
+    color: #555555;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #111111;
+}
+
+
+/* ------------------------------
+   3. Home / Hero Section
+------------------------------ */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+#home div:first-child {
+    max-width: 600px;
+}
+
+#home h1 {
+    font-size: 48px;
+    margin: 10px 0;
+    color: #222222;
+}
+
+#home h2 {
+    font-size: 24px;
+    color: #777777;
+    margin-bottom: 20px;
+}
+
+#home p {
+    margin-bottom: 20px;
+    color: #666666;
+}
+
+#home a {
+    display: inline-block;
+    padding: 10px 22px;
+    margin-right: 10px;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+#home a:hover {
+    background-color: #333333;
+    color: white;
+}
+
+#home img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #dddddd;
+}
+
+
+/* ------------------------------
+   4. About Section
+------------------------------ */
+
+#about {
+    background-color: #eaeae7;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #222222;
+}
+
+#about p {
+    max-width: 750px;
+    color: #555555;
+}
+
+
+/* ------------------------------
+   5. Skills Section
+------------------------------ */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background-color: #e5e5e1;
+    padding: 10px 22px;
+    border-radius: 5px;
+    border: 1px solid #d5d5d0;
+}
+
+
+/* ------------------------------
+   6. Projects Section
+------------------------------ */
+
+#projects {
+    background-color: #eaeae7;
+}
+
+#projects div {
+    background-color: #f8f8f6;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+#projects h3 {
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+#projects p {
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+#projects a {
+    color: #444444;
+    text-decoration: underline;
+}
+
+
+/* ------------------------------
+   7. Contact Section
+------------------------------ */
+
+#contact p {
+    margin-bottom: 12px;
+    color: #555555;
+}
+
+#contact a {
+    color: #333333;
+    text-decoration: underline;
+}
+
+
+/* ------------------------------
+   8. Footer
+------------------------------ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #333333;
+    color: #eeeeee;
+}
+
+
+/* ------------------------------
+   9. Responsive Design
+------------------------------ */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    #home img {
+        width: 200px;
+        height: 200px;
+    }
+
+    #home a {
+        margin-bottom: 10px;
+    }
+
+    #skills ul {
+        justify-content: center;
+    }
+}
